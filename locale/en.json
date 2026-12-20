@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Env Switch",
+    "description": "Multi-environment switcher: named profiles with provider, base URL, model, system prompt and API-key env var name; one-call switch, reorder, import/export JSON."
+  }
+}

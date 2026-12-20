@@ -1,0 +1,19 @@
+{
+  "name": "dsh-env-switch",
+  "displayName": { "en": "Env Switch", "zh": "多环境切换" },
+  "tagline": {
+    "en": "Named env profiles (URL, model, system prompt, key env var) — switch in one call.",
+    "zh": "多套环境配置（地址、模型、系统提示词、Key 变量名），一句话切换"
+  },
+  "description": {
+    "en": "Multi-environment switcher: save named profiles with provider, base URL, default model, system prompt and the NAME of the env var holding the API key; switch with one call, reorder (top/bottom/±1), delete, export/import JSON. Secrets are rejected and never stored; data lives in <workspace>/.dsh/env-switch/envs.json. No config, no API key.",
+    "zh": "多环境配置切换：保存命名配置（服务商、接口地址、默认模型、系统提示词、存放 API Key 的环境变量名），一键切换、排序（置顶/置底/上下移）、删除、JSON 导入导出。密钥值会被拒绝、绝不落盘；数据存在 <工作区>/.dsh/env-switch/envs.json。零配置、零密钥。"
+  },
+  "tags": ["dsh", "env", "profiles", "config", "switch", "model"],
+  "tools": ["env_list", "env_save", "env_use", "env_delete", "env_move", "env_export", "env_import"],
+  "commands": ["env"],
+  "install": "dsh plugin --profile web add dsh-env-switch",
+  "compat": { "dsh": ">=0.2.2-rc.5 <0.3.0", "node": ">=20", "l5": true },
+  "license": "MIT",
+  "price": 0
+}
