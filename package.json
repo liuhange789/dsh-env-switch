@@ -1,15 +1,27 @@
 {
   "name": "dsh-env-switch",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Multi-environment switcher: save named profiles (provider, base URL, model, system prompt, API-key env var name), switch with one call, reorder, import/export JSON. Runs on any model. Secrets are never stored. No config, no API key.",
-  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "env", "profiles", "config", "switch", "model", "环境切换", "多环境"],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "env",
+    "profiles",
+    "config",
+    "switch",
+    "model",
+    "环境切换",
+    "多环境"
+  ],
   "author": "liuhange",
   "license": "MIT",
   "type": "module",
   "main": "./lib/index.js",
   "exports": {
     ".": "./lib/index.js",
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./client": "./lib/client.js"
   },
   "files": [
     "lib",
@@ -23,6 +35,12 @@
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "slots"
+      ]
     }
   },
   "scripts": {
@@ -45,6 +63,6 @@
   },
   "publishConfig": {
     "access": "public",
-    "provenance": true
+    "provenance": false
   }
 }
